@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bisson Auto · dal 1941 (demo)</title>
+<meta name="description" content="Demo di restyling non ufficiale per Bisson Auto S.p.A., realizzata da CarlHost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--soil:#1B1612;--soil2:#2A221B;--ochre:#C9A063;--sage:#EDF0EC;--sage2:#DFE4DE;--blue:#2B4C9B;--blue2:#203a78;--ink:#16130F;--muted:#5d625b;--line:rgba(22,19,15,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Public Sans",system-ui,sans-serif;background:var(--sage);color:var(--ink);line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.a{font-family:Anybody,sans-serif;font-variation-settings:"wdth" 130;font-weight:800;letter-spacing:-.02em;line-height:.92}
+.demo{background:#0f0c09;color:#c9bfae;font-size:12.5px;text-align:center;padding:7px 14px;position:relative;z-index:60}.demo b{color:#fff}.demo a{color:var(--ochre)}
+.top{position:fixed;top:31px;left:0;right:0;z-index:50;padding:14px clamp(16px,4vw,44px);display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.top>*{pointer-events:auto;background:rgba(27,22,18,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:14px;color:#f1ebe0}
+.logo{padding:10px 16px;text-decoration:none;font-family:Anybody;font-variation-settings:"wdth" 150;font-weight:900;font-size:19px;letter-spacing:.04em}
+.nav{display:flex;gap:2px;padding:5px}
+.nav a{text-decoration:none;font-size:14px;padding:9px 12px;border-radius:10px}
+.nav a:hover{background:rgba(255,255,255,.08)}
+.nav .wa{background:var(--ochre);color:#1b140a;font-weight:700}
+@media(max-width:860px){.nav a:not(.wa){display:none}}
+
+.stage{position:relative;height:200vh;background:var(--soil)}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.labs{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;transform:translate(-50%,-100%);color:#f6e7c8;font-size:12px;white-space:nowrap;padding-bottom:8px;text-align:center;transition:opacity .4s;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.lb b{display:block;font-family:Anybody;font-variation-settings:"wdth" 120;font-weight:750;font-size:14px;color:#fff}
+.copy{position:absolute;left:clamp(16px,4vw,44px);right:clamp(16px,4vw,44px);bottom:clamp(30px,7vh,70px);color:#f6efe2;max-width:980px}
+.copy h1{font-size:clamp(46px,7.2vw,118px)}
+.copy p{margin-top:20px;max-width:560px;font-size:clamp(16px,1.3vw,19px);color:#e0d5c3}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 21px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;border:1.5px solid transparent}
+.btn.o{background:var(--ochre);color:#1b140a}.btn.o:hover{background:#d8b47c}
+.btn.g{border-color:rgba(255,255,255,.4);color:#fff}.btn.g:hover{border-color:#fff}
+.btn.b{background:var(--blue);color:#fff}.btn.b:hover{background:var(--blue2)}
+.btn svg{width:18px;height:18px}
+
+.sec{max-width:1320px;margin:0 auto;padding:clamp(80px,10vw,140px) clamp(16px,4vw,44px)}
+.sec h2{font-size:clamp(40px,5.6vw,88px)}
+.sub{margin-top:16px;max-width:620px;font-size:clamp(16px,1.3vw,18.5px);color:#454a44}
+/* archive */
+.arch{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin-top:48px;align-items:end}
+.arch figure img{width:100%;display:block;border-radius:4px}
+.arch figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.decades{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.dc{padding:20px 20px 24px 0;border-bottom:1px solid var(--line)}
+.dc b{font-family:Anybody;font-variation-settings:"wdth" 140;font-weight:850;font-size:40px;line-height:1;display:block}
+.dc p{font-size:14.5px;color:#454a44;margin-top:8px;max-width:270px}
+@media(max-width:900px){.arch{grid-template-columns:1fr}.decades{grid-template-columns:1fr 1fr}}
+/* numbers band */
+.band{background:var(--soil);color:#f1ebe0}
+.band .sec{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,60px);padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(60px,7vw,100px)}
+.band b{font-family:Anybody;font-variation-settings:"wdth" 150;font-weight:900;font-size:clamp(52px,6.4vw,104px);line-height:.9;display:block;color:var(--ochre)}
+.band p{margin-top:12px;color:#d7ccb9;font-size:15.5px;max-width:300px}
+@media(max-width:800px){.band .sec{grid-template-columns:1fr}}
+/* sedi */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:36px}
+.filters button{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600}
+.filters button.on{background:var(--ink);color:#fff}
+.sedi{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:22px}
+.sd{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:opacity .3s,transform .3s}
+.sd.hide{display:none}
+.sd img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--sage2)}
+.sd .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:3px}
+.sd h3{font-family:Anybody;font-variation-settings:"wdth" 120;font-weight:800;font-size:21px;line-height:1.1}
+.sd span{font-size:13.5px;color:var(--muted)}
+.sd .br{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 6px}
+.sd .br i{font-style:normal;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--sage2)}
+.sd a{font-weight:700;font-size:14.5px;text-decoration:none;color:var(--blue)}
+/* esg */
+.esg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.esg div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.esg h3{font-family:Anybody;font-variation-settings:"wdth" 115;font-weight:800;font-size:20px;line-height:1.15;margin-bottom:8px}
+.esg p{font-size:14.5px;color:#454a44}
+@media(max-width:900px){.esg{grid-template-columns:1fr 1fr}}
+.wa{background:var(--blue);color:#fff}
+.wa .sec{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.wa .sub{color:#cdd8f2}
+.box{background:var(--blue2);border-radius:20px;padding:clamp(20px,3vw,30px)}
+.box .l{font-size:13px;color:#aebde3;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chips button{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:9px 14px;font-size:14.5px}
+.chips button.on{background:#fff;color:var(--ink);font-weight:700}
+.bub{background:#DCF8C6;color:#111b21;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;margin-bottom:18px}
+@media(max-width:900px){.wa .sec{grid-template-columns:1fr}}
+footer{background:var(--soil);color:#a89c88;font-size:13.5px}
+footer .in{max-width:1320px;margin:0 auto;padding:40px clamp(16px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer b{color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo di restyling</b> non ufficiale per Bisson Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Storia, foto e sedi dal sito attuale.</div>
+<header class="top"><a class="logo" href="#top">BISSON AUTO</a>
+  <nav class="nav" aria-label="Principale"><a href="#storia">Dal 1941</a><a href="#sedi">Sedi</a><a href="#sostenibilita">Sostenibilità</a><a class="wa" href="#whatsapp">WhatsApp</a></nav>
+</header>
+
+<main id="top">
+<section class="stage" aria-label="Il territorio di Bisson Auto">
+  <div class="stick">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="labs" id="labs" aria-hidden="true"></div>
+    <div class="copy">
+      <h1 class="a">Dal trattore Fordson alla tua prossima Ford.</h1>
+      <p>Dal 1941 la famiglia Bisson lavora questa terra: prima i trattori, poi i veicoli industriali, oggi Ford, Mazda, Volvo, Polestar e Lynk &amp; Co in una rete di sedi tra Vicenza, Padova, Rovigo e Chioggia.</p>
+      <div class="cta">
+        <a class="btn o" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a>
+        <a class="btn g" href="#sedi">Trova la sede più vicina</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="storia">
+  <h2 class="a rv">Ottant'anni, un solo nome sull'insegna.</h2>
+  <p class="sub rv">Vittorino Bisson apre come riparatore a Campedello e diventa rivenditore dei trattori Fordson per quasi tutta la provincia di Vicenza. Nel 1965 il figlio Gianfranco, a 24 anni, è il concessionario Ford più giovane d'Italia.</p>
+  <div class="arch">
+    <figure class="rv"><img src="img/b10.jpg" alt="La squadra davanti alla sede Ford Veicoli Industriali ditta Vittorino Bisson" loading="lazy"><figcaption>Anni Settanta: Ford Veicoli Industriali, ditta Vittorino Bisson.</figcaption></figure>
+    <figure class="rv"><img src="img/b11.jpg" alt="La sede Bisson di Vancimuglio nel 1990" loading="lazy"><figcaption>Vancimuglio, 1990: la sede sulla statale Vicenza-Padova.</figcaption></figure>
+  </div>
+  <div class="decades rv">
+    <div class="dc"><b>1941</b><p>Vittorino Bisson, officina a Campedello, rivenditore dei trattori Fordson.</p></div>
+    <div class="dc"><b>1965</b><p>Gianfranco prende le redini: a 24 anni il più giovane concessionario Ford in Italia.</p></div>
+    <div class="dc"><b>1975</b><p>La nuova sede di Vancimuglio: 20.000 mq tra showroom, officina e ricambi.</p></div>
+    <div class="dc"><b>1991</b><p>Arrivano le auto Ford per il sud della provincia di Vicenza, con Escort e Fiesta.</p></div>
+    <div class="dc"><b>1994-98</b><p>Bassano Automobili, la sede di Rosà e la Sport Auto di Schio.</p></div>
+    <div class="dc"><b>2000</b><p>La sede di Ponte Alto a Vicenza, fiore all'occhiello del gruppo.</p></div>
+    <div class="dc"><b>2003</b><p>Concessionario Mazda per la provincia di Vicenza e un museo di auto e trattori storici.</p></div>
+    <div class="dc"><b>Oggi</b><p>Ford, Ford Pro, Mazda, Volvo, Polestar e Lynk &amp; Co, con Vittorino, Luigi e Francesco cresciuti in azienda.</p></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="sec">
+    <div class="rv"><b>34%</b><p>la quota di trattori Ford venduti in provincia di Vicenza a fine anni Settanta, primo concessionario d'Italia.</p></div>
+    <div class="rv"><b>10.000</b><p>le persone alla “Scampagnata”, la festa che Bisson ha organizzato dal 1993 al 2006.</p></div>
+    <div class="rv"><b>+255</b><p>veicoli sul 2017: il premio Ford per la miglior crescita anno su anno nel 2018.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="sedi">
+  <h2 class="a rv">Una sede, sempre a due passi.</h2>
+  <div class="filters" id="flt" role="group" aria-label="Filtra per marchio"><button class="on" data-f="all">Tutte</button><button data-f="Ford">Ford</button><button data-f="Mazda">Mazda</button><button data-f="Volvo">Volvo</button><button data-f="Polestar">Polestar</button><button data-f="Lynk &amp; Co">Lynk &amp; Co</button><button data-f="Usato">Usato</button></div>
+  <div class="sedi" id="sedi-list"></div>
+</section>
+
+<section class="sec" id="sostenibilita" style="padding-top:0">
+  <h2 class="a rv">Il nostro secondo bilancio di sostenibilità.</h2>
+  <p class="sub rv">Pubblicato per il 2025, racconta impegni e risultati su quattro temi.</p>
+  <div class="esg">
+    <div class="rv"><h3>Meno impatto ambientale</h3><p>Mobilità sostenibile, uso responsabile delle risorse ed efficienza energetica.</p></div>
+    <div class="rv"><h3>Le persone al centro</h3><p>Formazione, benessere e crescita professionale dei collaboratori.</p></div>
+    <div class="rv"><h3>Sicurezza sul lavoro</h3><p>Prevenzione, salute e tutela negli ambienti di lavoro.</p></div>
+    <div class="rv"><h3>Vicini alla comunità</h3><p>Iniziative solidali, come la raccolta alimentare con Caritas nelle sedi di Vancimuglio e Padova.</p></div>
+  </div>
+</section>
+
+<section class="wa" id="whatsapp">
+  <div class="sec">
+    <div><h2 class="a">Scrivici, ti rispondiamo noi.</h2><p class="sub">Scegli marchio e richiesta: il messaggio arriva al WhatsApp Business di Bisson Auto, pronto da inviare.</p></div>
+    <div class="box">
+      <div class="l">Marchio</div><div class="chips" id="cB"><button class="on">Ford</button><button>Ford Pro</button><button>Mazda</button><button>Volvo</button><button>Polestar</button><button>Lynk &amp; Co</button></div>
+      <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo</button><button>un test drive</button><button>il tagliando</button><button>la valutazione del mio usato</button><button>un noleggio</button></div>
+      <div class="bub" id="bub"></div>
+      <a class="btn o" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="in"><div><b>Bisson Auto S.p.A.</b><br>Via Nazionale 56, Grumolo delle Abbadesse (VI) · P.IVA 02202650244</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+
+<script>
+const SEDI=[
+ ["Vancimuglio","Ford Store e Centro Usato","Via Nazionale 56, Grumolo delle Abbadesse","0444 210800",["Ford","Usato"],"b13.jpg",45.50,11.67],
+ ["Vicenza Ponte Alto","Ford","Strada Padana verso Verona 89","0444 963511",["Ford"],"b05.jpg",45.535,11.50],
+ ["Padova","Ford Store","Via Nona Strada 19","049 776099",["Ford"],"b03.jpg",45.40,11.92],
+ ["Altavilla Vicentina","Volvo, Mazda, Lynk & Co","Via Tavernelle 3","0444 980130",["Volvo","Mazda","Lynk & Co"],"b07.jpg",45.51,11.46],
+ ["Schio","Ford, Mazda, Volvo, Polestar","Via Lago Trasimeno 54","0445 575464",["Ford","Mazda","Volvo","Polestar"],"b04.jpg",45.71,11.36],
+ ["Rosà","Ford e Mazda","Via Capitano Alessio 172","0424 85697",["Ford","Mazda"],null,45.72,11.76],
+ ["Arzignano","Ford","Viale dell'Industria 33/B","0444 671095",["Ford"],"b08.jpg",45.52,11.33],
+ ["Este","Ford","Via degli Artigiani 1","0429 1711255",["Ford"],"b02.jpg",45.23,11.66],
+ ["Chioggia","Ford","Via Ridotto Madonna 38","041 491511",["Ford"],"b01.jpg",45.22,12.28],
+ ["Rovigo","Ford","Tangenziale Est 50","0425 472711",["Ford"],"b00.jpg",45.07,11.79]];
+window.__S=SEDI;
+const L=document.getElementById("sedi-list");
+L.innerHTML=SEDI.map(s=>`<article class="sd" data-b="${s[4].join("|")}">${s[5]?`<img src="img/${s[5]}" alt="Sede Bisson Auto di ${s[0]}" loading="lazy">`:`<img src="img/b09.jpg" alt="Officina Bisson Auto" loading="lazy" style="filter:grayscale(.3)">`}<div class="in"><h3>${s[0]}</h3><span>${s[2]}</span><div class="br">${s[4].map(b=>`<i>${b}</i>`).join("")}</div><a href="tel:+39${s[3].replace(/\s/g,"")}">${s[3]}</a></div></article>`).join("");
+document.getElementById("flt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("#flt button").forEach(x=>x.classList.toggle("on",x===b));const f=b.dataset.f;L.querySelectorAll(".sd").forEach(c=>c.classList.toggle("hide",f!=="all"&&!c.dataset.b.split("|").includes(f)));});
+let br="Ford",need="un preventivo";
+function upd(){const t=`Salve, vorrei ${need} per ${br}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393457618833?text="+encodeURIComponent(t);}
+[["cB",v=>br=v],["cW",v=>need=v]].forEach(([id,s])=>document.getElementById(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;b.parentNode.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));s(b.textContent);upd();}));upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canvas=document.getElementById("gl"),labs=document.getElementById("labs");
+let r;try{r=new THREE.WebGLRenderer({canvas,antialias:true});}catch(e){}
+if(r){
+const mobile=innerWidth<820;
+r.setPixelRatio(Math.min(devicePixelRatio,mobile?1.4:1.7));
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(42,1,.1,200);
+// sky dome
+const sky=new THREE.Mesh(new THREE.SphereGeometry(90,32,16),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,
+ vertexShader:`varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`varying vec3 vP;void main(){float h=normalize(vP).y;vec3 c=mix(vec3(.93,.62,.33),vec3(.12,.15,.27),smoothstep(-.02,.35,h));c=mix(c,vec3(1.,.78,.48),smoothstep(.12,0.,abs(h-.01))*.6);gl_FragColor=vec4(c,1.);}`}));scene.add(sky);
+// field
+const SX=60,SZ=60,NX=mobile?220:340,NZ=mobile?220:340;
+const geo=new THREE.PlaneGeometry(SX,SZ,NX,NZ);geo.rotateX(-Math.PI/2);
+const field=new THREE.ShaderMaterial({uniforms:{uTime:{value:0},uSun:{value:new THREE.Vector3(-.6,.18,-1).normalize()}},
+ vertexShader:`uniform float uTime;varying vec3 vW;varying float vF;
+ float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+ float H(vec2 p){float hill=n(p*.06)*1.4+n(p*.15)*.4;float d=p.x*.92+p.y*.38;float fur=abs(sin(d*5.2));fur=pow(fur,.6)*.09;return hill+fur;}
+ void main(){vec3 p=position;p.y=H(p.xz);vW=p;vF=abs(sin((p.x*.92+p.z*.38)*5.2));gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+ fragmentShader:`uniform vec3 uSun;varying vec3 vW;varying float vF;
+ void main(){vec3 dx=dFdx(vW),dy=dFdy(vW);vec3 N=normalize(cross(dx,dy));if(N.y<0.)N=-N;
+  float d=max(dot(N,uSun),0.);float rim=pow(1.-max(dot(N,vec3(0,1,0)),0.),2.);
+  vec3 soil=mix(vec3(.13,.095,.07),vec3(.24,.17,.11),vF);
+  vec3 c=soil*(.35+.9*d)+vec3(1.,.66,.33)*pow(d,6.)*.55+vec3(.9,.55,.3)*rim*.12;
+  float dist=length(vW.xz-cameraPosition.xz);float fog=smoothstep(8.,46.,dist);c=mix(c,vec3(.78,.5,.3),fog*.85);
+  gl_FragColor=vec4(c,1.);}`,extensions:{derivatives:true}});
+scene.add(new THREE.Mesh(geo,field));
+// sedi beacons (lat/lon mapped onto the field)
+const S=window.__S;const toXZ=(lat,lon)=>new THREE.Vector3((lon-11.75)*26,0,-(lat-45.38)*30);
+function Hjs(x,z){const n=(a,b)=>{const xi=Math.floor(a),yi=Math.floor(b),xf=a-xi,yf=b-yi,u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);const h=(p,q)=>{const s=Math.sin(p*127.1+q*311.7)*43758.5453;return s-Math.floor(s);};const A=h(xi,yi),B=h(xi+1,yi),C=h(xi,yi+1),D=h(xi+1,yi+1);return A+(B-A)*u+(C-A)*v+(A-B-C+D)*u*v;};return n(x*.06,z*.06)*1.4+n(x*.15,z*.15)*.4+.05;}
+const beams=[];
+const bm=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide,uniforms:{uT:{value:0}},
+ vertexShader:`varying vec2 vU;void main(){vU=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`uniform float uT;varying vec2 vU;void main(){float a=pow(1.-vU.y,2.)*.8;gl_FragColor=vec4(vec3(1.,.82,.5)*a,a);}`});
+const lamp=new THREE.MeshBasicMaterial({color:0xfff0cc});
+S.forEach(s=>{const p=toXZ(s[6],s[7]);p.y=Hjs(p.x,p.z);
+ const beam=new THREE.Mesh(new THREE.CylinderGeometry(.06,.14,3.2,20,1,true),bm);beam.position.copy(p).add(new THREE.Vector3(0,1.6,0));scene.add(beam);
+ const l=new THREE.Mesh(new THREE.SphereGeometry(.09,16,8),lamp);l.position.copy(p).add(new THREE.Vector3(0,.12,0));scene.add(l);
+ const el=document.createElement("div");el.className="lb";el.innerHTML=`<b>${s[0]}</b>${s[1]}`;labs.appendChild(el);beams.push({p,el});});
+// tractor light ploughing a furrow
+const tr=new THREE.Group();const head=new THREE.PointLight(0xffd59a,6,6,1.6);tr.add(head);
+const glow=new THREE.Sprite(new THREE.SpriteMaterial({color:0xffe2b0,transparent:true,opacity:.9,blending:THREE.AdditiveBlending,map:(()=>{const c=document.createElement("canvas");c.width=c.height=64;const x=c.getContext("2d");const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,"rgba(255,255,255,1)");g.addColorStop(1,"rgba(255,255,255,0)");x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);})()}));glow.scale.set(.7,.7,1);tr.add(glow);scene.add(tr);
+function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<820?55:42;cam.updateProjectionMatrix();}
+addEventListener("resize",resize);resize();
+let mx=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;},{passive:true});
+const stage=document.querySelector(".stage");const clock=new THREE.Clock();const v=new THREE.Vector3();
+function frame(){const t=reduce?0:clock.getElapsedTime();
+ const pr=Math.min(1,Math.max(0,(scrollY-stage.offsetTop)/(stage.offsetHeight-innerHeight)));
+ const z=14-pr*10,y=3.4-pr*1.2;cam.position.set(mx*1.6-pr*2,y+Hjs(0,z),z);cam.lookAt(-pr*1.5,.6,z-12);
+ // tractor runs along a furrow line near the camera
+ const s=((t*.08)%1)*2-1;const dir=new THREE.Vector2(.38,-.92).normalize();const base=new THREE.Vector2(-2,z-7);
+ const px=base.x+dir.x*s*14,pz=base.y+dir.y*s*14;tr.position.set(px,Hjs(px,pz)+.25,pz);
+ beams.forEach(b=>{v.copy(b.p).add(new THREE.Vector3(0,.55,0)).project(cam);const vis=v.z<1&&Math.abs(v.x)<1.05&&v.y>-1&&v.y<1;b.el.style.left=((v.x*.5+.5)*canvas.clientWidth)+"px";b.el.style.top=((-v.y*.5+.5)*canvas.clientHeight)+"px";b.el.style.opacity=vis?1:0;});
+ r.render(scene,cam);requestAnimationFrame(frame);}
+frame();
+}
+</script>
+</body>
+</html>
